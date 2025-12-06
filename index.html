@@ -1,0 +1,2431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADP Gráfica - Soluções Gráficas para Todo o Brasil</title>
+    <meta name="description" content="ADP Gráfica - Gráfica rápida e serviços gráficos completos para todo o Brasil. Cartões, flyers, banners, material corporativo.">
+    
+    <!-- Fontes e ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS SDK ATUALIZADO - Correção do erro 418 -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // INICIALIZE O EMAILJS COM SUA PUBLIC KEY
+            // Substitua "YOUR_PUBLIC_KEY" pela chave pública da sua conta EmailJS
+            emailjs.init({
+                publicKey: "d6XNIbga1yKUlHqAq", 
+                blockHeadless: true, // Bloqueia navegadores headless (bots)
+                limitRate: {
+                    throttle: 10000, // Limita para 1 requisição a cada 10 segundos
+                }
+            });
+        })();
+    </script>
+    
+    <style>
+        /* [Todo o CSS original permanece EXATAMENTE IGUAL] */
+        /* Reset e variáveis */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        :root {
+            --vermelho: #E74C3C;
+            --vermelho-escuro: #C0392B;
+            --azul: #3498DB;
+            --azul-escuro: #2980B9;
+            --amarelo: #F1C40F;
+            --amarelo-escuro: #F39C12;
+            --preto: #2C3E50;
+            --branco: #FFFFFF;
+            --cinza: #7F8C8D;
+            --cinza-claro: #ECF0F1;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--preto);
+            background-color: var(--branco);
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        section {
+            padding: 4rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--azul-escuro);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--vermelho), var(--amarelo));
+            border-radius: 3px;
+        }
+        
+        .section-title p {
+            color: var(--preto);
+            max-width: 700px;
+            margin: 1.5rem auto 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--vermelho);
+            color: var(--branco);
+            padding: 1rem 2.2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.5);
+            background: var(--vermelho-escuro);
+        }
+        
+        .btn-accent {
+            background: var(--amarelo);
+            color: var(--preto);
+            box-shadow: 0 4px 15px rgba(241, 196, 15, 0.5);
+        }
+        
+        .btn-accent:hover {
+            background: var(--amarelo-escuro);
+            box-shadow: 0 8px 25px rgba(241, 196, 15, 0.7);
+        }
+        
+        /* Header Top */
+        .header-top {
+            background: var(--azul);
+            color: var(--branco);
+            padding: 0.6rem 0;
+            font-size: 0.9rem;
+        }
+        
+        .header-top-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .header-contact-info {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .header-contact-info a {
+            color: var(--branco);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .header-contact-info a:hover {
+            color: var(--amarelo);
+        }
+        
+        .header-contact-info i {
+            color: var(--amarelo);
+        }
+        
+        .header-social a {
+            color: var(--branco);
+            margin-left: 1rem;
+            transition: color 0.3s;
+            font-size: 1.1rem;
+        }
+        
+        .header-social a:hover {
+            color: var(--amarelo);
+        }
+        
+        /* Header Principal */
+        header {
+            background-color: var(--branco);
+            padding: 0.2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+            border-bottom: 4px solid var(--amarelo);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.125rem 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--vermelho);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+            line-height: 1;
+        }
+        
+        .logo-subtitle {
+            font-size: 1rem;
+            color: var(--cinza);
+            margin-top: 0;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+        
+        /* Menu */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: var(--preto);
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.3rem 0;
+            position: relative;
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--vermelho);
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--vermelho);
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--preto);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.9), rgba(41, 128, 185, 0.9)), url('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            height: 90vh;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            color: var(--branco);
+        }
+        
+        .hero-content {
+            max-width: 900px;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            font-weight: 900;
+            text-transform: uppercase;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            font-weight: 600;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        .hero-features {
+            display: flex;
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+        
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1.2rem 1.5rem;
+            border-radius: 12px;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s;
+        }
+        
+        .hero-feature:hover {
+            transform: translateY(-5px);
+        }
+        
+        .hero-feature i {
+            font-size: 2.5rem;
+            color: var(--amarelo);
+        }
+        
+        .hero-feature div h3 {
+            margin-bottom: 0.3rem;
+            font-size: 1.3rem;
+        }
+        
+        .hero-feature div p {
+            margin: 0;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        /* Destaques */
+        .highlights {
+            background: var(--cinza-claro);
+        }
+        
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .highlight-card {
+            background: var(--branco);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            border-top: 5px solid var(--azul);
+        }
+        
+        .highlight-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .highlight-icon {
+            font-size: 3.5rem;
+            color: var(--vermelho);
+            margin-bottom: 1.5rem;
+        }
+        
+        .highlight-card h3 {
+            margin-bottom: 1rem;
+            color: var(--preto);
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .highlight-card p {
+            color: var(--cinza);
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+        
+        /* Serviços */
+        .services {
+            background-color: var(--branco);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .service-card {
+            background: var(--cinza-claro);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            border-top: 5px solid var(--vermelho);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-image {
+            height: 220px;
+            overflow: hidden;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s;
+        }
+        
+        .service-card:hover .service-image img {
+            transform: scale(1.15);
+        }
+        
+        .service-content {
+            padding: 2rem;
+        }
+        
+        .service-content h3 {
+            margin-bottom: 1rem;
+            color: var(--preto);
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .service-content ul {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+        
+        .service-content ul li {
+            margin-bottom: 0.7rem;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            color: var(--cinza);
+        }
+        
+        .service-content ul li i {
+            color: var(--vermelho);
+        }
+        
+        /* Sobre */
+        .about {
+            background: var(--cinza-claro);
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: var(--preto);
+            font-weight: 800;
+        }
+        
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            color: var(--cinza);
+        }
+        
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2.5rem;
+        }
+        
+        .about-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+            padding: 1.5rem;
+            background: var(--branco);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        
+        .about-feature:hover {
+            transform: translateY(-5px);
+        }
+        
+        .about-feature i {
+            color: var(--vermelho);
+            font-size: 1.8rem;
+        }
+        
+        .about-feature h4 {
+            margin-bottom: 0.5rem;
+            color: var(--preto);
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border: 5px solid var(--branco);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .about-stats {
+            display: flex;
+            justify-content: space-around;
+            background: linear-gradient(135deg, var(--azul), var(--azul-escuro));
+            color: var(--branco);
+            padding: 2.5rem;
+            border-radius: 15px;
+            margin-top: 3rem;
+            text-align: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .stat {
+            flex: 1;
+            min-width: 150px;
+        }
+        
+        .stat h3 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--amarelo);
+            font-weight: 900;
+        }
+        
+        .stat p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        /* Proprietários */
+        .owners {
+            background: var(--branco);
+        }
+        
+        .owners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 4rem;
+        }
+        
+        .owner-card {
+            background: var(--cinza-claro);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s;
+            border: 8px solid var(--branco);
+        }
+        
+        .owner-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .owner-image {
+            height: 380px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .owner-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s;
+        }
+        
+        .owner-card:hover .owner-image img {
+            transform: scale(1.1);
+        }
+        
+        .owner-content {
+            padding: 2.2rem;
+        }
+        
+        .owner-content h3 {
+            margin-bottom: 1.2rem;
+            color: var(--preto);
+            font-size: 1.6rem;
+            font-weight: 800;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .owner-content h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--vermelho);
+        }
+        
+        .owner-content p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: var(--cinza);
+        }
+        
+        .owner-quote {
+            background: rgba(52, 152, 219, 0.1);
+            padding: 1.8rem;
+            border-radius: 12px;
+            margin-top: 1.5rem;
+            border-left: 5px solid var(--vermelho);
+            position: relative;
+        }
+        
+        .owner-quote::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 4rem;
+            color: var(--vermelho);
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+        
+        .owner-quote p {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: var(--preto);
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .owner-quote cite {
+            font-weight: 700;
+            color: var(--vermelho);
+            font-size: 1rem;
+        }
+        
+        /* Porque Escolher */
+        .why-choose {
+            background: linear-gradient(135deg, var(--azul), var(--azul-escuro));
+            color: var(--branco);
+        }
+        
+        .why-choose .section-title h2 {
+            color: var(--branco);
+        }
+        
+        .why-choose .section-title h2::after {
+            background: var(--amarelo);
+        }
+        
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .reason-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .reason-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .reason-icon {
+            font-size: 3.5rem;
+            color: var(--amarelo);
+            margin-bottom: 1.5rem;
+        }
+        
+        .reason-card h3 {
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .reason-card p {
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+        
+        /* Processo */
+        .work-process {
+            background: var(--branco);
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--cinza-claro);
+            z-index: 1;
+        }
+        
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .step-number {
+            width: 120px;
+            height: 120px;
+            background: var(--vermelho);
+            color: var(--branco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin: 0 auto 1.8rem;
+            position: relative;
+            border: 8px solid var(--branco);
+        }
+        
+        .process-step h3 {
+            margin-bottom: 1rem;
+            color: var(--preto);
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+        
+        .process-step p {
+            color: var(--cinza);
+            max-width: 200px;
+            margin: 0 auto;
+        }
+        
+        /* Portfólio */
+        .portfolio {
+            background: var(--cinza-claro);
+        }
+        
+        .portfolio-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .filter-btn {
+            background: var(--branco);
+            border: 2px solid var(--cinza);
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--vermelho);
+            color: var(--branco);
+            border-color: var(--vermelho);
+        }
+        
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        
+        .portfolio-item {
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+            height: 280px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s;
+        }
+        
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s;
+        }
+        
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(52, 152, 219, 0.95);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+            padding: 2rem;
+            text-align: center;
+            color: var(--branco);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .portfolio-overlay h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        
+        /* Rádio */
+        .radio-section {
+            background: linear-gradient(135deg, var(--vermelho), var(--vermelho-escuro));
+            color: var(--branco);
+            text-align: center;
+        }
+        
+        .radio-section .section-title h2 {
+            color: var(--branco);
+        }
+        
+        .radio-section .section-title h2::after {
+            background: var(--amarelo);
+        }
+        
+        .radio-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2.5rem;
+        }
+        
+        .radio-player {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 2.5rem;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 500px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .radio-player-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .play-btn {
+            background: var(--branco);
+            color: var(--vermelho);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+        }
+        
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .radio-info {
+            margin-top: 1.5rem;
+        }
+        
+        .radio-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .radio-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .radio-link {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.9rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            color: var(--branco);
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-weight: 700;
+        }
+        
+        .radio-link:hover {
+            background: var(--branco);
+            color: var(--vermelho);
+        }
+        
+        /* Depoimentos */
+        .testimonials {
+            background: var(--branco);
+        }
+        
+        .testimonials-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-item {
+            background: var(--cinza-claro);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+        
+        .testimonial-item::before {
+            content: '"';
+            font-size: 8rem;
+            position: absolute;
+            left: 20px;
+            top: 10px;
+            color: var(--vermelho);
+            opacity: 0.15;
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.8rem;
+            position: relative;
+            z-index: 2;
+            font-size: 1.2rem;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid var(--vermelho);
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 0.3rem;
+            color: var(--preto);
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+        
+        /* Contato */
+        .contact {
+            background: var(--cinza-claro);
+        }
+        
+        .contact-content {
+            display: flex;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.8rem;
+            margin-bottom: 2.8rem;
+        }
+        
+        .contact-info-icon {
+            background: var(--vermelho);
+            color: var(--branco);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-info-text h3 {
+            margin-bottom: 0.5rem;
+            color: var(--preto);
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+        
+        .contact-info-text p, .contact-info-text a {
+            color: var(--cinza);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .contact-info-text a:hover {
+            color: var(--vermelho);
+        }
+        
+        .contact-form {
+            flex: 1;
+            background: var(--branco);
+            padding: 2.8rem;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            min-width: 300px;
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.7rem;
+            font-weight: 700;
+            color: var(--preto);
+            font-size: 1.1rem;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid var(--cinza);
+            border-radius: 8px;
+            font-size: 1.05rem;
+            transition: border 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--vermelho);
+            outline: none;
+        }
+        
+        .form-group textarea {
+            height: 180px;
+            resize: vertical;
+        }
+        
+        .form-status {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            display: none;
+        }
+        
+        .form-status.success {
+            background: rgba(46, 204, 113, 0.1);
+            color: #27ae60;
+            border: 2px solid #27ae60;
+            display: block;
+        }
+        
+        .form-status.error {
+            background: rgba(231, 76, 60, 0.1);
+            color: #c0392b;
+            border: 2px solid #c0392b;
+            display: block;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--preto);
+            color: var(--branco);
+            padding: 4rem 0 1.5rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3.5rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.8rem;
+            font-size: 1.5rem;
+            position: relative;
+            padding-bottom: 0.8rem;
+            color: var(--branco);
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--amarelo);
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #BDC3C7;
+            text-decoration: none;
+            margin-bottom: 1rem;
+            display: block;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: var(--amarelo);
+        }
+        
+        .footer-services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1.2rem;
+            margin-top: 1.8rem;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+            font-size: 1.3rem;
+        }
+        
+        .social-links a:hover {
+            background: var(--vermelho);
+            color: var(--branco);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            color: #BDC3C7;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .logo-text {
+                font-size: 3rem;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .logo-text {
+                font-size: 2.6rem;
+            }
+            
+            .process-steps::before {
+                display: none;
+            }
+            
+            .step-number {
+                width: 100px;
+                height: 100px;
+                font-size: 2.2rem;
+            }
+            
+            .process-step {
+                margin-bottom: 2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-top {
+                display: none;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            nav ul li {
+                margin: 0.5rem 1rem;
+            }
+            
+            .hero {
+                height: auto;
+                min-height: 600px;
+                padding: 4rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+                text-align: center;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+                text-align: center;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-features {
+                flex-direction: column;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 0.5rem;
+                right: 1rem;
+            }
+            
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 1rem;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav ul li {
+                margin: 0.7rem 0;
+            }
+            
+            .logo-text {
+                font-size: 2.3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .contact-content {
+                flex-direction: column;
+            }
+            
+            .owner-image {
+                height: 320px;
+            }
+            
+            .step-number {
+                width: 90px;
+                height: 90px;
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            section {
+                padding: 3rem 0;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+            
+            .btn {
+                padding: 0.9rem 1.8rem;
+            }
+            
+            .footer-services {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-text {
+                font-size: 2rem;
+            }
+            
+            .logo-subtitle {
+                font-size: 0.9rem;
+            }
+            
+            .about-stats {
+                flex-direction: column;
+            }
+            
+            .stat h3 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Topo do cabeçalho -->
+    <div class="header-top">
+        <div class="container">
+            <div class="header-top-content">
+                <div class="header-contact-info">
+                    <a href="https://wa.me/5511980423750" target="_blank">
+                        <i class="fab fa-whatsapp"></i> (11) 98042-3750
+                    </a>
+                    <a href="mailto:adpgrafica2015@gmail.com">
+                        <i class="fas fa-envelope"></i> adpgrafica2015@gmail.com
+                    </a>
+                </div>
+                <div class="header-social">
+                    <a href="https://www.facebook.com/adoniantoniodonizeti.pafumewra" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/adoniwra/" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@adpgrafica" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho principal -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div>
+                        <div class="logo-text">ADP GRÁFICA</div>
+                        <div class="logo-subtitle">SOLUÇÕES GRÁFICAS COMPLETAS</div>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#proprietarios">Proprietários</a></li>
+                        <li><a href="#portfolio">Portfólio</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>SOLUÇÕES GRÁFICAS DE ALTA QUALIDADE</h1>
+                <p>Há mais de 28 anos oferecendo serviços gráficos completos para todo o Brasil. Da criação à entrega, qualidade garantida!</p>
+                <div class="hero-buttons">
+                    <a href="#servicos" class="btn">Nossos Serviços</a>
+                    <a href="#contato" class="btn btn-accent">Solicitar Orçamento</a>
+                </div>
+                
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <div>
+                            <h3>Entrega Rápida</h3>
+                            <p>Prazos curtos e cumpridos</p>
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>Qualidade Garantida</h3>
+                            <p>Alta qualidade de impressão</p>
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h3>Suporte Personalizado</h3>
+                            <p>Atendimento especializado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destaques -->
+    <section class="highlights">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Diferenciais</h2>
+                <p>Descubra os diferenciais que fazem da nossa gráfica a melhor escolha para seus projetos</p>
+            </div>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Impressão Digital</h3>
+                    <p>Tecnologia de ponta para resultados impecáveis e de alta qualidade</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Design Criativo</h3>
+                    <p>Profissionais qualificados para transformar suas ideias em realidade</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Entregamos em todo o Brasil, com agilidade e segurança</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Qualidade Garantida</h3>
+                    <p>Materiais premium e acabamento perfeito em todos os projetos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Serviços</h2>
+                <p>Oferecemos uma ampla gama de serviços gráficos para atender todas as suas necessidades</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Impressão Digital">
+                    </div>
+                    <div class="service-content">
+                        <h3>Impressão Digital</h3>
+                        <p>Impressão de alta qualidade para todos os tipos de materiais promocionais e corporativos.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Cartões de visita</li>
+                            <li><i class="fas fa-check"></i> Flyers e panfletos</li>
+                            <li><i class="fas fa-check"></i> Banners e outdoors</li>
+                            <li><i class="fas fa-check"></i> Adesivos e etiquetas</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Design Gráfico">
+                    </div>
+                    <div class="service-content">
+                        <h3>Design Gráfico</h3>
+                        <p>Criação de identidade visual e materiais gráficos profissionais para sua empresa.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Logotipos e marcas</li>
+                            <li><i class="fas fa-check"></i> Papelaria corporativa</li>
+                            <li><i class="fas fa-check"></i> Material promocional</li>
+                            <li><i class="fas fa-check"></i> Apresentações</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Material Editorial">
+                    </div>
+                    <div class="service-content">
+                        <h3>Material Editorial</h3>
+                        <p>Produção de livros, revistas, catálogos e outros materiais editoriais com qualidade superior.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Revistas e jornais</li>
+                            <li><i class="fas fa-check"></i> Catálogos comerciais</li>
+                            <li><i class="fas fa-check"></i> Livros e manuais</li>
+                            <li><i class="fas fa-check"></i> Relatórios anuais</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nós</h2>
+                <p>Conheça mais sobre nossa história e o que nos torna diferentes</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>ADP Gráfica - 28 Anos de Excelência</h3>
+                    <p>Fundada e dirigida em Santo André, região do ABC paulista, por Antonio Donizeti Pafume e Kátia Virgínia da Silva, a ADP Gráfica atua há mais de 28 anos no mercado gráfico, oferecendo soluções completas para empresas de todos os tamanhos em todo o território nacional.</p>
+                    <p>Trabalhamos com seriedade, transparência e compromisso para a satisfação total de nossos clientes.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h4>Missão</h4>
+                                <p>Oferecer soluções gráficas de alta qualidade com prazo e preço justos.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h4>Visão</h4>
+                                <p>Ser referência em serviços gráficos em nível nacional.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Valores</h4>
+                                <p>Qualidade, compromisso, inovação e atendimento personalizado.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contato" class="btn" style="margin-top: 2rem;">Fale Conosco</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://i.ibb.co/G3TVXNgw/Captura-de-tela-2025-09-28-134546.jpg" alt="Sobre a ADP Gráfica">
+                </div>
+            </div>
+            
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>28+</h3>
+                    <p>Anos de Experiência</p>
+                </div>
+                <div class="stat">
+                    <h3>5000+</h3>
+                    <p>Clientes Satisfeitos</p>
+                </div>
+                <div class="stat">
+                    <h3>10000+</h3>
+                    <p>Projetos Entregues</p>
+                </div>
+                <div class="stat">
+                    <h3>24h</h3>
+                    <p>Atendimento Rápido</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proprietários -->
+    <section id="proprietarios" class="owners">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Proprietários</h2>
+                <p>Conheça os fundadores e responsáveis pela ADP Gráfica</p>
+            </div>
+            
+            <div class="owners-grid">
+                <div class="owner-card">
+                    <div class="owner-image">
+                        <img src="https://i.ibb.co/Rkps37Z4/5f89ba1e16fe033066e6f3825b5dc385.jpg" alt="Antonio Donizeti Pafume">
+                    </div>
+                    <div class="owner-content">
+                        <h3>Antonio Donizeti Pafume</h3>
+                        <p>Com mais de 28 anos de experiência no mercado gráfico, Donizete é o fundador e proprietário da ADP Gráfica. Sua paixão por qualidade e atenção aos detalhes são os pilares que sustentam o sucesso da empresa.</p>
+                        <p>Nascido e criado em Santo André, Donizete conhece profundamente as necessidades das empresas locais e regionais, oferecendo soluções personalizadas que realmente fazem a diferença para seus clientes.</p>
+                        <p>Na ADP Gráfica, ele é responsável pela administração e gestão geral da empresa.</p>
+                        
+                        <div class="owner-quote">
+                            <p>"Acredito que cada projeto gráfico conta uma história. Minha missão é garantir que essa história seja contada com a máxima qualidade e impacto visual."</p>
+                            <cite>— Antonio Donizeti Pafume</cite>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="owner-card">
+                    <div class="owner-image">
+                        <img src="https://i.ibb.co/9HnNx0vh/Imagem-do-Whats-App-de-2025-10-10-s-19-26-12-5c80c6be.jpg" alt="Kátia Virgínia da Silva">
+                    </div>
+                    <div class="owner-content">
+                        <h3>Kátia Virgínia da Silva</h3>
+                        <p>Kátia Virgínia da Silva é coproprietária da ADP Gráfica e responsável pela linha de frente das vendas. Com sua experiência e dedicação, ela garante que cada cliente receba um atendimento personalizado e de qualidade.</p>
+                        <p>Natural de Campina Grande, Paraíba, Kátia traz para a empresa sua energia e comprometimento.</p>
+                        <p>Com mais de 28 anos de atuação no mercado gráfico, ela possui um profundo conhecimento das necessidades dos clientes e das melhores soluções para cada projeto.</p>
+                        
+                        <div class="owner-quote">
+                            <p>"Meu objetivo é entender as necessidades de cada cliente e oferecer a melhor solução gráfica para seu negócio. A satisfação do cliente é minha maior prioridade."</p>
+                            <cite>— Kátia Virgínia da Silva</cite>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Porque Escolher -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que Escolher a ADP Gráfica?</h2>
+                <p>Descubra os diferenciais que fazem da nossa gráfica a melhor escolha para seus projetos</p>
+            </div>
+            
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Agilidade</h3>
+                    <p>Processos otimizados para entregas rápidas sem comprometer a qualidade.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Preço Justo</h3>
+                    <p>Custos competitivos com a melhor relação custo-benefício do mercado.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Equipe especializada para entender e atender suas necessidades específicas.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Qualidade Garantida</h3>
+                    <p>Utilizamos materiais premium e tecnologia de ponta em todos os projetos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo de Trabalho -->
+    <section class="work-process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Como Trabalhamos</h2>
+                <p>Um processo simples e eficiente para garantir a qualidade do seu projeto</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Briefing</h3>
+                    <p>Entendemos suas necessidades e objetivos para o projeto.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Orçamento</h3>
+                    <p>Preparamos uma proposta detalhada com prazos e valores.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Produção</h3>
+                    <p>Executamos o projeto com qualidade e atenção aos detalhes.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Entrega</h3>
+                    <p>Entregamos o trabalho finalizado dentro do prazo combinado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nosso Portfólio</h2>
+                <p>Confira alguns dos nossos trabalhos recentes</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="impressao">Impressão</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="editorial">Editorial</button>
+                <button class="filter-btn" data-filter="sinalizacao">Sinalização</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="impressao">
+                    <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cartões de visita">
+                    <div class="portfolio-overlay">
+                        <h3>Cartões de Visita</h3>
+                        <p>Impressão em papel premium</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Identidade visual">
+                    <div class="portfolio-overlay">
+                        <h3>Identidade Visual</h3>
+                        <p>Desenvolvimento de marca</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="editorial">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Catálogo">
+                    <div class="portfolio-overlay">
+                        <h3>Catálogo Comercial</h3>
+                        <p>Produção editorial completa</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="sinalizacao">
+                    <img src="https://images.unsplash.com/photo-1584824486539-53bb4646bdbc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Banner">
+                    <div class="portfolio-overlay">
+                        <h3>Banners Publicitários</h3>
+                        <p>Design e impressão</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="impressao">
+                    <img src="https://images.unsplash.com/photo-1551830820-330a71b99659?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Flyers">
+                    <div class="portfolio-overlay">
+                        <h3>Flyers Promocionais</h3>
+                        <p>Impressão em grande quantidade</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="sinalizacao">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Placa">
+                    <div class="portfolio-overlay">
+                        <h3>Sinalização Interna</h3>
+                        <p>Placas e adesivos personalizados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rádio ABC -->
+    <section id="radio" class="radio-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Rádio Web ABC</h2>
+                <p>Ouça nossa programação e acompanhe nossas redes sociais</p>
+            </div>
+            
+            <div class="radio-content">
+                <div class="radio-player">
+                    <div class="radio-player-controls">
+                        <!-- Botão de play/pause corrigido -->
+                        <div class="play-btn" id="radioPlayBtn">
+                            <i class="fas fa-play" id="radioIcon"></i>
+                        </div>
+                    </div>
+                    <div class="radio-info">
+                        <h3 id="radioTitle">Web Rádio ABC - Ao Vivo</h3>
+                        <p id="radioStatus">Clique para tocar a transmissão ao vivo</p>
+                        <!-- Elemento de áudio removido do HTML e criado via JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="radio-links">
+                    <a href="https://www.webradioabc.com.br/" class="radio-link" target="_blank">
+                        <i class="fas fa-globe"></i> Site Oficial
+                    </a>
+                    <a href="https://www.facebook.com/adoniantoniodonizeti.pafumewra" class="radio-link" target="_blank">
+                        <i class="fab fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="https://www.instagram.com/adoniwra/" class="radio-link" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://www.youtube.com/@webradioabc" class="radio-link" target="_blank">
+                        <i class="fab fa-youtube"></i> YouTube
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>O que nossos clientes dizem</h2>
+                <p>Confira alguns depoimentos de quem já utilizou nossos serviços</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-item">
+                    <div class="testimonial-text">
+                        "Trabalho excelente! A ADP Gráfica entregou nosso material com qualidade superior ao esperado e dentro do prazo combinado. O atendimento foi impecável e o resultado final superou nossas expectativas. Recomendo!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente">
+                        </div>
+                        <div class="author-info">
+                            <h4>Mariana Silva</h4>
+                            <p>Diretora de Marketing - Empresa XYZ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+                <p>Solicite um orçamento ou tire suas dúvidas. Estamos à disposição!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Endereço</h3>
+                            <p>Rua Dona Nina Zanotto, 40 - Jd. Las Vegas - Santo André/SP</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Telefone</h3>
+                            <p>(11) 98042-3750 (WhatsApp)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>E-mail</h3>
+                            <p>adpgrafica2015@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/adoniantoniodonizeti.pafumewra" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/adoniwra/" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@adpgrafica" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Formulário de contato com atributos autocomplete corrigidos -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" required autocomplete="name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" autocomplete="tel">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="servico">Serviço de Interesse</label>
+                        <select id="servico" name="servico">
+                            <option value="">Selecione um serviço</option>
+                            <option value="impressao">Impressão Digital</option>
+                            <option value="design">Design Gráfico</option>
+                            <option value="editorial">Material Editorial</option>
+                            <option value="sinalizacao">Sinalização</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Descreva seu projeto ou dúvida..." required autocomplete="off"></textarea>
+                    </div>
+                    
+                    <div class="form-status" id="formStatus"></div>
+                    
+                    <button type="submit" class="btn" id="submitBtn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ADP Gráfica</h3>
+                    <p>Há mais de 28 anos oferecendo soluções gráficas completas e de alta qualidade para empresas de todos os tamanhos em todo o Brasil.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/adoniantoniodonizeti.pafumewra" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/adoniwra/" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@adpgrafica" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <a href="#inicio">Início</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#proprietarios">Proprietários</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#contato">Contato</a>
+                    <a href="#radio">Rádio ABC</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Nossos Serviços</h3>
+                    <div class="footer-services">
+                        <a href="#servicos">Impressão Digital</a>
+                        <a href="#servicos">Design Gráfico</a>
+                        <a href="#servicos">Material Editorial</a>
+                        <a href="#servicos">Sinalização</a>
+                        <a href="#servicos">Cartões de Visita</a>
+                        <a href="#servicos">Banners e Faixas</a>
+                        <a href="#servicos">Adesivos Personalizados</a>
+                        <a href="#servicos">Panfletos e Flyers</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Inscreva-se para receber nossas novidades e promoções.</p>
+                    <form id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" id="newsletterEmail" placeholder="Seu e-mail" required style="padding: 0.9rem; margin-bottom: 0.8rem;" autocomplete="email">
+                            <button type="submit" class="btn" style="width: 100%; padding: 0.9rem;">Inscrever</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 ADP Gráfica - Antonio Donizeti Pafume & Kátia Virgínia da Silva. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JavaScript corrigidos -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log("DOM carregado, inicializando...");
+            
+            // ============================================
+            // 1. MENU MOBILE
+            // ============================================
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('nav');
+            
+            if (mobileMenuBtn && nav) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                });
+                
+                document.querySelectorAll('nav a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        if (window.innerWidth <= 768) {
+                            nav.classList.remove('active');
+                        }
+                    });
+                });
+            }
+
+            // ============================================
+            // 2. FILTRO DO PORTFÓLIO
+            // ============================================
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // ============================================
+            // 3. SUAVIZAR ROLAGEM PARA LINKS ÂNCORA
+            // ============================================
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        window.scrollTo({
+                            top: target.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // ============================================
+            // 4. PLAYER DE RÁDIO CORRIGIDO
+            // ============================================
+            const radioPlayBtn = document.getElementById('radioPlayBtn');
+            const radioIcon = document.getElementById('radioIcon');
+            const radioStatus = document.getElementById('radioStatus');
+            let radioStream = null;
+            let isPlaying = false;
+            
+            // URL da stream de áudio da Rádio Web ABC
+            const RADIO_STREAM_URL = 'https://s22.maxcast.com.br:8043/live?id=464314009042';
+            
+            if (radioPlayBtn) {
+                radioPlayBtn.addEventListener('click', function() {
+                    if (!isPlaying) {
+                        // Cria o elemento de áudio se não existir
+                        if (!radioStream) {
+                            radioStream = new Audio();
+                            radioStream.src = RADIO_STREAM_URL;
+                            radioStream.preload = 'none';
+                            radioStream.crossOrigin = 'anonymous';
+                            
+                            // Configura para stream de áudio
+                            radioStream.type = 'audio/mpeg';
+                            
+                            // Evento para quando começa a tocar
+                            radioStream.addEventListener('playing', function() {
+                                radioIcon.classList.remove('fa-play');
+                                radioIcon.classList.add('fa-pause');
+                                if (radioStatus) radioStatus.textContent = 'Transmissão ao vivo';
+                                isPlaying = true;
+                            });
+                            
+                            // Evento para erros
+                            radioStream.addEventListener('error', function(e) {
+                                console.error('Erro na transmissão de rádio:', e);
+                                radioIcon.classList.remove('fa-pause');
+                                radioIcon.classList.add('fa-play');
+                                if (radioStatus) radioStatus.textContent = 'Erro ao conectar. Tente mais tarde.';
+                                isPlaying = false;
+                                alert('Não foi possível conectar à rádio. Verifique sua conexão ou tente novamente mais tarde.');
+                            });
+                        }
+                        
+                        // Tenta reproduzir a stream
+                        radioStream.play().then(() => {
+                            console.log('Rádio iniciada com sucesso');
+                        }).catch(error => {
+                            console.error('Erro ao reproduzir rádio:', error);
+                            radioIcon.classList.remove('fa-pause');
+                            radioIcon.classList.add('fa-play');
+                            if (radioStatus) radioStatus.textContent = 'Erro ao conectar. Clique para tentar novamente.';
+                            isPlaying = false;
+                            alert('Não foi possível iniciar a transmissão. Verifique sua conexão com a internet.');
+                        });
+                        
+                    } else {
+                        // Pausa a transmissão
+                        if (radioStream) {
+                            radioStream.pause();
+                            radioIcon.classList.remove('fa-pause');
+                            radioIcon.classList.add('fa-play');
+                            if (radioStatus) radioStatus.textContent = 'Clique para tocar a transmissão ao vivo';
+                            isPlaying = false;
+                        }
+                    }
+                });
+            }
+
+            // ============================================
+            // 5. FORMULÁRIO DE CONTATO CORRIGIDO (EmailJS)
+            // ============================================
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const submitBtn = document.getElementById('submitBtn');
+                    const formStatus = document.getElementById('formStatus');
+                    
+                    // Validação dos campos
+                    const nome = document.getElementById('nome').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const telefone = document.getElementById('telefone').value.trim();
+                    const mensagem = document.getElementById('mensagem').value.trim();
+                    
+                    if (!nome || !email || !mensagem) {
+                        showFormStatus('Por favor, preencha todos os campos obrigatórios (*).', 'error');
+                        return;
+                    }
+                    
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email)) {
+                        showFormStatus('Por favor, insira um email válido.', 'error');
+                        return;
+                    }
+                    
+                    // Desativa o botão durante o envio
+                    const originalText = submitBtn.textContent;
+                    submitBtn.textContent = 'Enviando...';
+                    submitBtn.disabled = true;
+                    
+                    if (formStatus) formStatus.style.display = 'none';
+                    
+                    try {
+                        // Verifica se o EmailJS está disponível
+                        if (typeof emailjs === 'undefined') {
+                            throw new Error('EmailJS não carregado corretamente');
+                        }
+                        
+                        // Configuração do EmailJS
+                        // SUBSTITUA ESTES VALORES PELAS SUAS CREDENCIAIS REAIS
+                        const serviceID = "service_ab0qv2n"; // Seu Service ID
+                        const templateID = "template_89c9s9l"; // Seu Template ID
+                        
+                        // Usa o método sendForm que é mais adequado para formulários HTML
+                        const response = await emailjs.sendForm(
+                            serviceID, 
+                            templateID, 
+                            contactForm
+                        );
+                        
+                        console.log('Email enviado com sucesso:', response);
+                        showFormStatus('Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
+                        contactForm.reset();
+                        
+                    } catch (error) {
+                        console.error('Erro ao enviar formulário:', error);
+                        
+                        // Fallback: método alternativo (abrir cliente de email)
+                        const servico = document.getElementById('servico').value || 'Não especificado';
+                        const mensagemFormatada = `
+Nome: ${nome}
+Email: ${email}
+Telefone: ${telefone || 'Não informado'}
+Serviço de interesse: ${servico}
+
+Mensagem:
+${mensagem}
+                        `;
+                        
+                        const assunto = `Orçamento ADP Gráfica - ${nome}`;
+                        const corpoEmail = encodeURIComponent(mensagemFormatada);
+                        const mailtoLink = `mailto:adpgrafica2015@gmail.com?subject=${encodeURIComponent(assunto)}&body=${corpoEmail}`;
+                        
+                        showFormStatus('EmailJS não disponível. Redirecionando para envio por email...', 'success');
+                        
+                        setTimeout(() => {
+                            window.location.href = mailtoLink;
+                            contactForm.reset();
+                        }, 1000);
+                        
+                    } finally {
+                        // Reativa o botão
+                        submitBtn.textContent = originalText;
+                        submitBtn.disabled = false;
+                    }
+                });
+            }
+
+            // ============================================
+            // 6. NEWSLETTER
+            // ============================================
+            const newsletterForm = document.getElementById('newsletterForm');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const emailInput = document.getElementById('newsletterEmail');
+                    const email = emailInput.value.trim();
+                    
+                    if (email) {
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (emailRegex.test(email)) {
+                            showFormStatus('Obrigado por se inscrever em nossa newsletter!', 'success');
+                            newsletterForm.reset();
+                        } else {
+                            showFormStatus('Por favor, insira um email válido.', 'error');
+                        }
+                    } else {
+                        showFormStatus('Por favor, insira seu email.', 'error');
+                    }
+                });
+            }
+
+            // ============================================
+            // 7. FUNÇÃO PARA MOSTRAR STATUS DO FORMULÁRIO
+            // ============================================
+            function showFormStatus(message, type) {
+                const formStatus = document.getElementById('formStatus');
+                if (!formStatus) return;
+                
+                formStatus.textContent = message;
+                formStatus.className = 'form-status ' + type;
+                formStatus.style.display = 'block';
+                
+                setTimeout(() => {
+                    formStatus.scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'center'
+                    });
+                }, 100);
+                
+                if (type === 'success') {
+                    setTimeout(() => {
+                        formStatus.style.display = 'none';
+                    }, 8000);
+                }
+            }
+
+            // ============================================
+            // 8. ANIMAÇÕES
+            // ============================================
+            // Animações dos números estatísticos
+            const statsSection = document.querySelector('.about-stats');
+            if (statsSection) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateStats();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                
+                observer.observe(statsSection);
+            }
+
+            // Animação de elementos ao rolar
+            const animatedElements = document.querySelectorAll('.highlight-card, .service-card, .owner-card, .reason-card');
+            if (animatedElements.length > 0) {
+                const elementObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                        }
+                    });
+                }, { threshold: 0.1 });
+                
+                animatedElements.forEach(el => {
+                    el.style.opacity = '0';
+                    el.style.transform = 'translateY(20px)';
+                    el.style.transition = 'opacity 0.5s, transform 0.5s';
+                    elementObserver.observe(el);
+                });
+            }
+        });
+
+        // Função para animar estatísticas
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat h3');
+            statNumbers.forEach(stat => {
+                const text = stat.textContent;
+                const number = parseInt(text);
+                if (isNaN(number)) return;
+                
+                let count = 0;
+                const increment = number / 50;
+                const timer = setInterval(() => {
+                    count += increment;
+                    if (count >= number) {
+                        stat.textContent = text;
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(count) + '+';
+                    }
+                }, 30);
+            });
+        }
+    </script>
+</body>
+</html>
